@@ -6,7 +6,6 @@
 |---|---|
 | **Live app** | https://ajaia-docs-umber-seven.vercel.app |
 | **Source repository** | https://github.com/thomasbridges/ajaia-docs |
-| **Walkthrough video** | link in `VIDEO_URL.txt` |
 | **Demo accounts** | `alice@ajaia.test`, `bob@ajaia.test`, `carol@ajaia.test`, all with password **`demo1234`** (one-click buttons on the login page) |
 
 ## What's in this folder
@@ -18,7 +17,6 @@
 | `AI_WORKFLOW.md` | AI workflow note: tools used, where AI helped, what was changed or rejected, how correctness was verified |
 | `SUBMISSION.md` | This file |
 | `LIVE_URL.txt` | Live app link and demo accounts |
-| `VIDEO_URL.txt` | Walkthrough video link |
 | `screenshots/` | 8 screenshots: login, dashboard, editor, share dialog, view-only mode, conflict banner, 404 for users without access, mobile |
 | `source/ajaia-docs/` | Complete source code, the same as the GitHub repository (browsable) |
 | `source/ajaia-docs.zip` | The same source code as a single download |
