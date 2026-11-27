@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+/* ---- Editor surface ---------------------------------------------------- */
+.doc-editor .tiptap {
+  outline: none;
+  min-height: 60vh;
+}
+
+.doc-editor .tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  @apply pointer-events-none float-left h-0 text-slate-400;
+}
+
+.doc-editor .tiptap a {
+  @apply cursor-text text-blue-700 underline;
+}
