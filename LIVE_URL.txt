@@ -1,0 +1,8 @@
+Live app: https://ajaia-docs-umber-seven.vercel.app
+
+Demo accounts (password for all: demo1234). The login page also has one-click sign-in buttons.
+  alice@ajaia.test  owns "Welcome to Ajaia Docs" (shared with Bob as Editor); view-only on Bob's "Q3 planning notes"
+  bob@ajaia.test    can edit Alice's welcome doc; owns "Q3 planning notes"
+  carol@ajaia.test  nothing shared with her; opening Alice's doc shows a 404
+
+Source: https://github.com/thomasbridges/ajaia-docs
