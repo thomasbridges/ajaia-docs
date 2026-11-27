@@ -60,7 +60,16 @@ export async function convertFileToDocument(file: {
     throw new UnprocessableError("We couldn't find any text in that file.", "no_text");
   }
 
-  return { title: titleFromFilename(file.name), content: assertValidContent(content) };
+  try {
+    return { title: titleFromFilename(file.name), content: assertValidContent(content) };
+  } catch (err) {
+    if (err instanceof PayloadTooLargeError) {
+      throw new PayloadTooLargeError(
+        "That file has more text than a single document supports (about 1 MB of text). Try splitting it.",
+      );
+    }
+    throw err;
+  }
 }
 
 async function toHtml(kind: ImportKind, bytes: Uint8Array): Promise<string> {

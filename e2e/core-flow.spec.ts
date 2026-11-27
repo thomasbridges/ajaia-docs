@@ -89,4 +89,10 @@ test("create, format, persist, share view-only, enforce access", async ({ page }
   await signInAs(page, "Carol Nguyen");
   await page.goto(docUrl);
   await expect(page.getByRole("heading", { name: "Document not found" })).toBeVisible();
+
+  // --- Clean up (keeps shared demo deployments tidy when run with E2E_BASE_URL)
+  await signOut(page);
+  await signInAs(page, "Alice Johnson");
+  const res = await page.request.delete(`/api/documents/${docUrl.split("/").pop()}`);
+  expect(res.status()).toBe(204);
 });

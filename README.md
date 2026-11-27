@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor: create and format documents, import files, and share them with view or edit access.
 
-**Live demo:** _LIVE_URL_ (see [Demo accounts](#demo-accounts))
+**Live demo:** https://ajaia-docs-umber-seven.vercel.app (see [Demo accounts](#demo-accounts))
 
 ![Editor](docs/screenshots/03-editor.png)
 
@@ -12,7 +12,7 @@ A lightweight collaborative document editor: create and format documents, import
 |---|---|
 | **Documents** | Create, rename (click the title), edit, delete (owner only). Changes **autosave** with a visible status ("Saving…", "All changes saved"). |
 | **Rich text** | Bold, italic, underline, Heading 1–3, bulleted and numbered lists, undo/redo. Keyboard shortcuts (⌘/Ctrl+B/I/U) and Markdown shortcuts (`#`, `-`, `1.`) work too. |
-| **File import** | Upload **.txt, .md or .docx (max 4 MB)** to create a new editable document. Headings, bold, italic, underline and lists are kept. Images and tables are not imported. |
+| **File import** | Upload **.txt, .md or .docx (max 4 MB file, about 1 MB of text)** to create a new editable document. Headings, bold, italic, underline and lists are kept. Images and tables are not imported. |
 | **Sharing** | The owner shares by email as **Viewer** or **Editor**, and can change a role or revoke access at any time. The dashboard separates **My documents** from **Shared with me**. Viewers get a read-only editor. Roles are enforced on the server. |
 | **Persistence** | Postgres. Documents are stored as structured editor JSON, so formatting round-trips exactly. |
 | **Concurrent edits** | Each document has a version number. If two people save over each other, the second person sees a banner with "Load latest" or "Keep mine". Nothing is lost silently. |
@@ -85,6 +85,8 @@ CI (GitHub Actions) runs lint, typecheck, Vitest, and then Playwright against a 
 2. **Storage → Neon → Create** (or `vercel integration add neon`). This sets `DATABASE_URL` and `DATABASE_URL_UNPOOLED`.
 3. Add `SESSION_SECRET` (from `openssl rand -base64 32`) under Environment Variables.
 4. Deploy. The `vercel-build` script applies migrations over the unpooled connection, runs the idempotent seed, then builds.
+
+The live demo was deployed with the Vercel CLI (`npx vercel deploy --prod`). Connecting the GitHub repo under Vercel → Project → Settings → Git turns on automatic deploys on every push.
 
 ## Project structure
 

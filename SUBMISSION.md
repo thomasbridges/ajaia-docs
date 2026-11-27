@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| **Live app** | _LIVE_URL_ |
-| **Source** | _REPO_URL_ (the same code is in this folder) |
+| **Live app** | https://ajaia-docs-umber-seven.vercel.app |
+| **Source** | https://github.com/thomasbridges/ajaia-docs (the same code is in this folder) |
 | **Walkthrough video** | see `VIDEO_URL.txt` |
 | **Demo accounts** | `alice@ajaia.test`, `bob@ajaia.test`, `carol@ajaia.test`, all with password **`demo1234`** (one-click buttons on the login page) |
 
