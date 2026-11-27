@@ -6,7 +6,6 @@
 |---|---|
 | **Live app** | https://ajaia-docs-umber-seven.vercel.app |
 | **Source** | https://github.com/thomasbridges/ajaia-docs (the same code is in this folder) |
-| **Walkthrough video** | see `VIDEO_URL.txt` |
 | **Demo accounts** | `alice@ajaia.test`, `bob@ajaia.test`, `carol@ajaia.test`, all with password **`demo1234`** (one-click buttons on the login page) |
 
 ## What's included
@@ -17,7 +16,6 @@
 | `docs/ARCHITECTURE.md` | Architecture note: priorities, data and access model, autosave and concurrency, import pipeline, scope cuts |
 | `docs/AI_WORKFLOW.md` | AI workflow note: tools, where AI helped, what was changed or rejected, how it was verified |
 | `SUBMISSION.md` | This file |
-| `VIDEO_URL.txt` | Link to the walkthrough video |
 | `docs/screenshots/` | 8 screenshots: login, dashboard, editor, share dialog, view-only, conflict banner, 404, mobile |
 | `src/` | Application source (Next.js 16, TypeScript, Tiptap 3, Drizzle) |
 | `drizzle/` | SQL migrations |
