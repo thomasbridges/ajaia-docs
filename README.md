@@ -86,7 +86,7 @@ CI (GitHub Actions) runs lint, typecheck, Vitest, and then Playwright against a 
 3. Add `SESSION_SECRET` (from `openssl rand -base64 32`) under Environment Variables.
 4. Deploy. The `vercel-build` script applies migrations over the unpooled connection, runs the idempotent seed, then builds.
 
-The live demo was deployed with the Vercel CLI (`npx vercel deploy --prod`). Connecting the GitHub repo under Vercel → Project → Settings → Git turns on automatic deploys on every push.
+The live demo's Vercel project is connected to this repo, so every push to `main` deploys to production automatically. Neon is connected to the Production and Development environments only. Preview deployments (other branches and PRs) have no database, so their builds fail on purpose instead of touching production data. To enable previews, connect Neon to the Preview environment, which gives each preview its own database branch.
 
 ## Project structure
 
